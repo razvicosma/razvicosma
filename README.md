@@ -4,11 +4,11 @@
 
 MSc Informatics student at the **Technical University of Munich**. I work on machine learning, computer vision and distributed systems. Before that: software developer at **NTT DATA** and **Bosch** in Cluj-Napoca.
 
-**[Website](https://razvicosma.github.io/)** · **[LinkedIn](https://linkedin.com/in/razvicosma)** · **[Google Scholar](https://scholar.google.com/citations?user=m2aYPz4AAAAJ)** · **[ORCID](https://orcid.org/0009-0001-5220-7404)** · **[Hugging Face](https://huggingface.co/razvi18)**
+**[Website](https://razvicosma.github.io/)** · **[LinkedIn](https://linkedin.com/in/razvicosma)** · **[Google Scholar](https://scholar.google.com/citations?user=m2aYPz4AAAAJ)** · **[ORCID](https://orcid.org/0009-0001-5220-7404)** · **[Hugging Face](https://huggingface.co/razvicosma)**
 
 ## Research
 
-**[Sparse Is All You Need](https://razvicosma.github.io/research/sparse-is-all-you-need/)** (first author, IEEE ICASC 2026): rebuilds full 3D volumes of the retina from fast, sparse eye scans, then outlines the retinal layers. [DOI](https://doi.org/10.1109/ICASC71360.2026.11815716) · [Code](https://github.com/razvicosma/OCT-3D-Drusen-Evolution-Tracking) · [Demo](https://huggingface.co/spaces/razvi18/OCT-3D)
+**[Sparse Is All You Need](https://razvicosma.github.io/research/sparse-is-all-you-need/)** (first author, IEEE ICASC 2026): rebuilds full 3D volumes of the retina from fast, sparse eye scans, then outlines the retinal layers. [DOI](https://doi.org/10.1109/ICASC71360.2026.11815716) · [Code](https://github.com/razvicosma/OCT-3D-Drusen-Evolution-Tracking) · [Demo](https://huggingface.co/spaces/razvicosma/OCT-3D)
 
 ## Hackathons
 
